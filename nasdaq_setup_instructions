@@ -1,0 +1,85 @@
+Absolutely — **set it up tomorrow morning, Monday 30 November. Its entry window is 3:30–6:30 pm UK time**, so it should not open trades in the morning. This is **DEMO only**.  Pasted text.txt
+
+## 1. Download and extract
+
+Download **Nasdaq_Live_Demo_Bot_MT5.zip[the bot ZIP](sandbox:/mnt/data/Nasdaq_Live_Demo_Bot_MT5.zip)**.
+
+Right-click it → **Extract All**. Open the extracted **`nasdaq_live_bot`** folder.
+
+You need a **Windows computer**, **MT5**, and **64-bit Python 3.12 or 3.13** installed.
+
+## 2. Open MT5
+
+Log into your **DEMO hedging account**, not a real-money account.
+
+Open **`US100.cash`** and select **M5**.
+
+In **Tools → Options → Expert Advisors**, enable algorithmic trading and untick **“Disable automatic trading through the external Python API.”**
+
+## 3. Install and test the bot
+
+Inside the `nasdaq_live_bot` folder, click the address bar, type **`cmd`**, and press **Enter**.
+
+Run these commands **one line at a time**:
+
+```bat
+py -3.13 -m venv .venv
+.venv\Scripts\python.exe -m pip install --upgrade pip
+.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+.venv\Scripts\python.exe -m pytest -q
+.venv\Scripts\python.exe simulate_demo.py
+```
+
+Use `py -3.12` in the first line instead if you installed Python 3.12. **Stop if installation or testing fails.**
+
+## 4. Read your account details
+
+In that same window, run:
+
+```bat
+.venv\Scripts\python.exe main.py --inspect
+```
+
+This checks your account and symbol **without placing a trade**.
+
+## 5. Complete the settings
+
+Right-click **`nasdaq_config.py`** → open with **Notepad**.
+
+Complete these settings, then save:
+
+| Setting | What to enter |
+|---|---|
+| `DEMO_SERVER_ALLOWLIST` | Your exact server from inspection, formatted as `("YourExactServer",)` |
+| `EXPECTED_ACCOUNT_LOGIN` | Your demo account number, without quotation marks |
+| `MAX_SPREAD_PRICE` | Your chosen maximum spread in index-price units |
+| `COMMISSION_CONFIRMED` | Check your broker’s fees and enter the correct commission settings first, then set this to `True` |
+| `BROKER_HOURS_CONFIRMED` | Check your broker allows the intended trading hours and 9 pm UK exit, then set this to `True` |
+
+**Don’t guess these values or change the strategy settings.**
+
+## 6. Check, then start
+
+Run:
+
+```bat
+.venv\Scripts\python.exe main.py --check
+```
+
+**Only after it passes**, run:
+
+```bat
+.venv\Scripts\python.exe main.py --run
+```
+
+Start before **3:30 pm UK time**. Starting in the morning is fine; it should wait for its trading window.
+
+## 7. Keep it running safely
+
+Keep **MT5 and the command window open**, with the computer plugged in, connected, and **sleep disabled**. Supervise the first session; check any demo trade has both a **stop-loss and take-profit**.
+
+At **9 pm UK time**, it attempts to close its remaining trades. **Check in MT5 that they actually closed.**
+
+To stop earlier, press **Ctrl+C once** and wait for confirmation that its positions are closed before closing either window.
+
+If you get stuck, send me a screenshot of the step or error, with your account number hidden and no passwords.
