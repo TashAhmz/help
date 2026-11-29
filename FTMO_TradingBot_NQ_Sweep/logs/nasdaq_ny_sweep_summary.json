@@ -1,0 +1,41 @@
+{
+  "symbol": "US100.cash",
+  "timeframe": "M1",
+  "test_start": "2026-11-23 07:18:00+00:00",
+  "test_end": "2026-11-27 20:13:00+00:00",
+  "initial_balance": 10000.0,
+  "final_equity": 10247.67810000006,
+  "return_pct": 2.476781000000594,
+  "max_drawdown_pct": 1.0409376482457988,
+  "trades": 10,
+  "profit_factor": 1.978405236215028,
+  "risk_per_trade": 0.005,
+  "reward_risk": 2.0,
+  "session_timezone": "America/New_York",
+  "entry_start_after_open_minutes": 60,
+  "entry_window_hours": 3,
+  "force_flat_time": "16:00",
+  "broker_specs": {
+    "point": 0.01,
+    "tick_size": 0.01,
+    "tick_value": 0.01,
+    "contract_size": 1.0,
+    "volume_min": 0.01,
+    "volume_max": 1000.0,
+    "volume_step": 0.01
+  },
+  "commission_rate_per_side": 0.0,
+  "slippage_ticks": 1.0,
+  "stats": {
+    "skipped_minimum_lot": 0,
+    "late_signals": 0,
+    "invalid_atr_signals": 0,
+    "daily_loss_locked_signals": 0,
+    "daily_trade_limit_skips": 0,
+    "daily_loss_lock_days": 0,
+    "session_fallbacks": 0,
+    "invalid_target_signals": 0,
+    "invalid_stop_signals": 0
+  },
+  "methodology_note": "Signals use prior completed swing levels and candle-close sweep/reclaim patterns. Entry is next M15 candle open. Stop is beyond the sweep wick; target is 3R from the actual simulated entry. New York local times use IANA timezone conversion. Candle-level fills, spread and slippage are approximations. No orders are sent."
+}
