@@ -1,1 +1,2 @@
-.venv\Scripts\python.exe -c "import MetaTrader5 as m; from datetime import datetime,timezone; m.initialize(); b=m.copy_rates_from_pos('US100.cash',m.TIMEFRAME_M5,0,2); print('UTC NOW:',datetime.now(timezone.utc)); print('MT5 M5 BARS:',[datetime.fromtimestamp(int(x['time']),timezone.utc) for x in b] if b is not None else 'Unavailable'); m.shutdown()"
+UTC NOW: 2026-11-30 19:45:21.307012+00:00
+MT5 M5 BARS: [datetime.datetime(2026, 11, 30, 21, 40, tzinfo=datetime.timezone.utc), datetime.datetime(2026, 11, 30, 21, 45, tzinfo=datetime.timezone.utc)]
