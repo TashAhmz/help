@@ -1,2 +1,45 @@
-UTC NOW: 2026-11-30 19:45:21.307012+00:00
-MT5 M5 BARS: [datetime.datetime(2026, 11, 30, 21, 40, tzinfo=datetime.timezone.utc), datetime.datetime(2026, 11, 30, 21, 45, tzinfo=datetime.timezone.utc)]
+{
+  "DEMO_VERIFIED": true,
+  "login": 1515441049,
+  "server": "FTMO-Demo",
+  "account_currency": "USD",
+  "balance": 10000.0,
+  "equity": 10000.0,
+  "margin_mode": 2,
+  "hedging_required_for_run": true,
+  "trade_allowed": true,
+  "trade_expert": true,
+  "terminal": {
+    "connected": true,
+    "trade_allowed": true,
+    "tradeapi_disabled": false,
+    "build": 6361,
+    "path": "C:\\Program Files\\MetaTrader 5"
+  },
+  "symbol": {
+    "name": "US100.cash",
+    "description": "NASDAQ 100 Index, Spot CFD",
+    "trade_contract_size": 1.0,
+    "point": 0.01,
+    "digits": 2,
+    "trade_tick_size": 0.01,
+    "trade_tick_value": 0.01,
+    "trade_tick_value_loss": 0.01,
+    "trade_tick_value_profit": 0.01,
+    "volume_min": 0.01,
+    "volume_max": 1000.0,
+    "volume_step": 0.01,
+    "volume_limit": 0.0,
+    "trade_stops_level": 0,
+    "trade_freeze_level": 0,
+    "trade_mode": 4,
+    "trade_exemode": 2,
+    "filling_mode": 3,
+    "order_mode": 127,
+    "chart_mode": 0,
+    "currency_profit": "USD",
+    "currency_margin": "USD"
+  }
+}
+READ ONLY: no order_check/order_send was submitted. Copy the exact demo server/login into nasdaq_config.py.
+REFUSED: Missing M5 bars in the recent decision window
