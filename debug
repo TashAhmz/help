@@ -1,4 +1,1 @@
-FTMO M5 BACKTEST - READ ONLY - NO ORDERS
-New York dates: 2026-11-23 to 2026-11-27 | symbol US100.cash | time mode: ftmo
-Fetching M5 candles from your connected MT5 demo terminal...
-BACKTEST FAILED: 3455 of 3460 broker M5 timestamps are irregular (e.g. 2026-11-10T23:05:00+00:00, 2026-11-10T23:10:00+00:00, 2026-11-10T23:15:00+00:00, 2026-11-10T23:20:00+00:00). The timestamp feed appears widely inconsistent; no P&L estimated. Send these examples for diagnosis.
+.venv\Scripts\python.exe ftmo_weekly_backtest_v3.py --start 2026-11-02 --end 2026-11-30 --output november_results
