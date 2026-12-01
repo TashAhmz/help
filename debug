@@ -1,45 +1,186 @@
-{
-  "DEMO_VERIFIED": true,
-  "login": 1515441049,
-  "server": "FTMO-Demo",
-  "account_currency": "USD",
-  "balance": 10000.0,
-  "equity": 10000.0,
-  "margin_mode": 2,
-  "hedging_required_for_run": true,
-  "trade_allowed": true,
-  "trade_expert": true,
-  "terminal": {
-    "connected": true,
-    "trade_allowed": true,
-    "tradeapi_disabled": false,
-    "build": 6361,
-    "path": "C:\\Program Files\\MetaTrader 5"
-  },
-  "symbol": {
-    "name": "US100.cash",
-    "description": "NASDAQ 100 Index, Spot CFD",
-    "trade_contract_size": 1.0,
-    "point": 0.01,
-    "digits": 2,
-    "trade_tick_size": 0.01,
-    "trade_tick_value": 0.01,
-    "trade_tick_value_loss": 0.01,
-    "trade_tick_value_profit": 0.01,
-    "volume_min": 0.01,
-    "volume_max": 1000.0,
-    "volume_step": 0.01,
-    "volume_limit": 0.0,
-    "trade_stops_level": 0,
-    "trade_freeze_level": 0,
-    "trade_mode": 4,
-    "trade_exemode": 2,
-    "filling_mode": 3,
-    "order_mode": 127,
-    "chart_mode": 0,
-    "currency_profit": "USD",
-    "currency_margin": "USD"
-  }
-}
-READ ONLY: no order_check/order_send was submitted. Copy the exact demo server/login into nasdaq_config.py.
-REFUSED: Missing M5 bars in the recent decision window
+2026-11-30 19:37:02,486 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': False}
+2026-11-30 23:34:38,488 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': False}
+2026-12-01 08:02:23,299 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': False}
+2026-12-01 08:03:02,710 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': False}
+2026-12-01 08:04:31,443 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': False}
+2026-12-01 08:10:48,339 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': False}
+2026-12-01 08:11:12,925 INFO STARTUP | Verified demo connection | {'server': 'FTMO-Demo', 'login': 1515441049, 'armed': True}
+2026-12-01 08:11:13,036 INFO MONITORING_STARTED | Primed at the current M5 bar; no historical signal replay | {}
+2026-12-01 08:15:01,239 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:10:00+00:00'}
+2026-12-01 08:20:00,048 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 08:20:01,199 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:15:00+00:00'}
+2026-12-01 08:25:00,775 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:20:00+00:00'}
+2026-12-01 08:30:00,116 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:25:00+00:00'}
+2026-12-01 08:35:00,830 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:30:00+00:00'}
+2026-12-01 08:40:00,286 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:35:00+00:00'}
+2026-12-01 08:45:00,691 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:40:00+00:00'}
+2026-12-01 08:50:01,064 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:45:00+00:00'}
+2026-12-01 08:55:00,295 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:50:00+00:00'}
+2026-12-01 09:00:00,599 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T08:55:00+00:00'}
+2026-12-01 09:05:00,255 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:00:00+00:00'}
+2026-12-01 09:10:00,789 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:05:00+00:00'}
+2026-12-01 09:15:00,260 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:10:00+00:00'}
+2026-12-01 09:20:00,551 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:15:00+00:00'}
+2026-12-01 09:25:00,067 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 09:25:01,215 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:20:00+00:00'}
+2026-12-01 09:30:00,595 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:25:00+00:00'}
+2026-12-01 09:35:00,026 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 09:35:01,255 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:30:00+00:00'}
+2026-12-01 09:40:00,408 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:35:00+00:00'}
+2026-12-01 09:45:00,632 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:40:00+00:00'}
+2026-12-01 09:50:00,655 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:45:00+00:00'}
+2026-12-01 09:55:00,658 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:50:00+00:00'}
+2026-12-01 10:00:00,206 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T09:55:00+00:00'}
+2026-12-01 10:05:00,508 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:00:00+00:00'}
+2026-12-01 10:10:00,145 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:05:00+00:00'}
+2026-12-01 10:15:01,015 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:10:00+00:00'}
+2026-12-01 10:20:00,332 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:15:00+00:00'}
+2026-12-01 10:25:00,695 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:20:00+00:00'}
+2026-12-01 10:30:01,033 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:25:00+00:00'}
+2026-12-01 10:35:00,675 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:30:00+00:00'}
+2026-12-01 10:40:00,783 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:35:00+00:00'}
+2026-12-01 10:45:01,074 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:40:00+00:00'}
+2026-12-01 10:50:00,330 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:45:00+00:00'}
+2026-12-01 10:55:00,669 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:50:00+00:00'}
+2026-12-01 11:00:00,927 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T10:55:00+00:00'}
+2026-12-01 11:05:00,921 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:00:00+00:00'}
+2026-12-01 11:10:00,308 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:05:00+00:00'}
+2026-12-01 11:15:00,814 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:10:00+00:00'}
+2026-12-01 11:19:31,693 ERROR CYCLE_BLOCKED | Stale/future quote (10.4s); market or connection may be unavailable | {}
+2026-12-01 11:19:32,770 ERROR CYCLE_BLOCKED | Stale/future quote (11.5s); market or connection may be unavailable | {}
+2026-12-01 11:19:33,880 ERROR CYCLE_BLOCKED | Stale/future quote (12.6s); market or connection may be unavailable | {}
+2026-12-01 11:19:34,946 ERROR CYCLE_BLOCKED | Stale/future quote (13.7s); market or connection may be unavailable | {}
+2026-12-01 11:19:36,066 ERROR CYCLE_BLOCKED | Stale/future quote (14.8s); market or connection may be unavailable | {}
+2026-12-01 11:19:37,131 ERROR CYCLE_BLOCKED | Stale/future quote (15.9s); market or connection may be unavailable | {}
+2026-12-01 11:19:38,242 ERROR CYCLE_BLOCKED | Stale/future quote (17.0s); market or connection may be unavailable | {}
+2026-12-01 11:19:39,317 ERROR CYCLE_BLOCKED | Stale/future quote (18.1s); market or connection may be unavailable | {}
+2026-12-01 11:19:40,405 ERROR CYCLE_BLOCKED | Stale/future quote (19.1s); market or connection may be unavailable | {}
+2026-12-01 11:19:41,498 ERROR CYCLE_BLOCKED | Stale/future quote (20.2s); market or connection may be unavailable | {}
+2026-12-01 11:19:42,607 ERROR CYCLE_BLOCKED | Stale/future quote (21.3s); market or connection may be unavailable | {}
+2026-12-01 11:19:43,673 ERROR CYCLE_BLOCKED | Stale/future quote (22.4s); market or connection may be unavailable | {}
+2026-12-01 11:19:44,772 ERROR CYCLE_BLOCKED | Stale/future quote (23.5s); market or connection may be unavailable | {}
+2026-12-01 11:19:45,849 ERROR CYCLE_BLOCKED | Stale/future quote (24.6s); market or connection may be unavailable | {}
+2026-12-01 11:19:46,962 ERROR CYCLE_BLOCKED | Stale/future quote (25.7s); market or connection may be unavailable | {}
+2026-12-01 11:19:48,044 ERROR CYCLE_BLOCKED | Stale/future quote (26.8s); market or connection may be unavailable | {}
+2026-12-01 11:19:49,160 ERROR CYCLE_BLOCKED | Stale/future quote (27.9s); market or connection may be unavailable | {}
+2026-12-01 11:19:50,239 ERROR CYCLE_BLOCKED | Stale/future quote (29.0s); market or connection may be unavailable | {}
+2026-12-01 11:20:00,126 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:15:00+00:00'}
+2026-12-01 11:25:00,442 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:20:00+00:00'}
+2026-12-01 11:30:00,750 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:25:00+00:00'}
+2026-12-01 11:35:00,039 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 11:35:01,239 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:30:00+00:00'}
+2026-12-01 11:40:00,321 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:35:00+00:00'}
+2026-12-01 11:45:01,002 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:40:00+00:00'}
+2026-12-01 11:50:00,779 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:45:00+00:00'}
+2026-12-01 11:55:00,153 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:50:00+00:00'}
+2026-12-01 12:00:00,463 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T11:55:00+00:00'}
+2026-12-01 12:05:00,308 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:00:00+00:00'}
+2026-12-01 12:10:00,708 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:05:00+00:00'}
+2026-12-01 12:15:01,046 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:10:00+00:00'}
+2026-12-01 12:20:00,302 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:15:00+00:00'}
+2026-12-01 12:25:00,508 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:20:00+00:00'}
+2026-12-01 12:30:00,500 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:25:00+00:00'}
+2026-12-01 12:35:01,132 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:30:00+00:00'}
+2026-12-01 12:40:00,728 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:35:00+00:00'}
+2026-12-01 12:45:00,016 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 12:45:01,252 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:40:00+00:00'}
+2026-12-01 12:50:00,683 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:45:00+00:00'}
+2026-12-01 12:54:59,917 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 12:55:01,105 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:50:00+00:00'}
+2026-12-01 13:00:00,392 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T12:55:00+00:00'}
+2026-12-01 13:05:00,003 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 13:05:01,212 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:00:00+00:00'}
+2026-12-01 13:10:01,020 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:05:00+00:00'}
+2026-12-01 13:15:00,758 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:10:00+00:00'}
+2026-12-01 13:20:00,561 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:15:00+00:00'}
+2026-12-01 13:24:59,844 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 13:25:01,062 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:20:00+00:00'}
+2026-12-01 13:30:00,488 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:25:00+00:00'}
+2026-12-01 13:35:00,505 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:30:00+00:00'}
+2026-12-01 13:40:00,835 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:35:00+00:00'}
+2026-12-01 13:45:00,062 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 13:45:01,310 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:40:00+00:00'}
+2026-12-01 13:49:59,872 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 13:50:01,116 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:45:00+00:00'}
+2026-12-01 13:55:00,820 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:50:00+00:00'}
+2026-12-01 14:00:00,300 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T13:55:00+00:00'}
+2026-12-01 14:01:41,901 CRITICAL DISCONNECTED | MT5 terminal is not connected; no new requests; protective broker stops may remain | {}
+2026-12-01 14:05:00,818 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:00:00+00:00'}
+2026-12-01 14:10:00,275 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:05:00+00:00'}
+2026-12-01 14:15:00,828 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:10:00+00:00'}
+2026-12-01 14:20:00,499 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:15:00+00:00'}
+2026-12-01 14:25:00,000 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 14:25:01,250 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:20:00+00:00'}
+2026-12-01 14:29:59,920 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 14:30:01,143 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:25:00+00:00'}
+2026-12-01 14:34:59,836 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 14:35:01,092 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:30:00+00:00'}
+2026-12-01 14:39:59,972 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 14:40:01,208 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:35:00+00:00'}
+2026-12-01 14:45:00,420 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:40:00+00:00'}
+2026-12-01 14:50:00,328 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:45:00+00:00'}
+2026-12-01 14:55:00,005 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 14:55:01,245 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:50:00+00:00'}
+2026-12-01 14:59:59,797 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 15:00:01,001 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T14:55:00+00:00'}
+2026-12-01 15:05:00,755 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:00:00+00:00'}
+2026-12-01 15:10:00,450 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:05:00+00:00'}
+2026-12-01 15:15:00,393 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:10:00+00:00'}
+2026-12-01 15:20:00,066 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 15:20:01,289 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:15:00+00:00'}
+2026-12-01 15:25:00,791 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:20:00+00:00'}
+2026-12-01 15:30:00,511 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:25:00+00:00'}
+2026-12-01 15:35:00,351 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:30:00+00:00'}
+2026-12-01 15:40:00,066 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 15:40:01,324 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:35:00+00:00'}
+2026-12-01 15:45:00,377 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:40:00+00:00'}
+2026-12-01 15:49:59,997 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 15:50:01,256 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:45:00+00:00'}
+2026-12-01 15:55:00,644 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:50:00+00:00'}
+2026-12-01 16:00:00,553 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T15:55:00+00:00'}
+2026-12-01 16:05:00,144 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:00:00+00:00'}
+2026-12-01 16:10:00,515 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:05:00+00:00'}
+2026-12-01 16:15:00,750 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:10:00+00:00'}
+2026-12-01 16:20:00,797 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:15:00+00:00'}
+2026-12-01 16:25:00,574 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:20:00+00:00'}
+2026-12-01 16:29:59,741 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 16:30:00,945 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:25:00+00:00'}
+2026-12-01 16:34:59,935 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 16:35:01,138 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:30:00+00:00'}
+2026-12-01 16:40:00,201 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:35:00+00:00'}
+2026-12-01 16:45:00,242 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:40:00+00:00'}
+2026-12-01 16:50:00,027 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 16:50:01,298 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:45:00+00:00'}
+2026-12-01 16:54:59,870 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 16:55:01,081 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:50:00+00:00'}
+2026-12-01 17:00:00,260 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T16:55:00+00:00'}
+2026-12-01 17:05:00,478 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:00:00+00:00'}
+2026-12-01 17:10:00,506 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:05:00+00:00'}
+2026-12-01 17:15:00,253 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:10:00+00:00'}
+2026-12-01 17:19:59,891 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 17:20:01,160 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:15:00+00:00'}
+2026-12-01 17:25:00,029 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 17:25:01,247 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:20:00+00:00'}
+2026-12-01 17:30:00,045 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 17:30:01,293 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:25:00+00:00'}
+2026-12-01 17:35:00,737 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:30:00+00:00'}
+2026-12-01 17:40:00,572 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:35:00+00:00'}
+2026-12-01 17:45:00,490 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:40:00+00:00'}
+2026-12-01 17:50:00,884 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:45:00+00:00'}
+2026-12-01 17:55:00,675 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:50:00+00:00'}
+2026-12-01 18:00:00,142 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T17:55:00+00:00'}
+2026-12-01 18:05:00,665 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:00:00+00:00'}
+2026-12-01 18:10:00,575 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:05:00+00:00'}
+2026-12-01 18:14:59,977 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 18:15:01,239 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:10:00+00:00'}
+2026-12-01 18:19:59,944 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 18:20:01,212 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:15:00+00:00'}
+2026-12-01 18:25:00,290 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:20:00+00:00'}
+2026-12-01 18:30:00,208 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:25:00+00:00'}
+2026-12-01 18:35:00,336 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:30:00+00:00'}
+2026-12-01 18:40:00,054 ERROR CYCLE_BLOCKED | Current bar is stale / future-dated; check UTC feed and PC clock | {}
+2026-12-01 18:40:01,215 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:35:00+00:00'}
+2026-12-01 18:45:00,504 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:40:00+00:00'}
+2026-12-01 18:50:00,435 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:45:00+00:00'}
+2026-12-01 18:55:00,524 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:50:00+00:00'}
+2026-12-01 19:00:00,361 INFO CANDLE_PROCESSED | Completed M5 candle: no qualifying sweep | {'candle': '2026-12-01T18:55:00+00:00'}
