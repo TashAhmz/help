@@ -1,1 +1,8 @@
-.venv\Scripts\python.exe ftmo_strategy_optimizer.py --start 2025-12-01 --end 2026-11-30 --output optimizer_12_months
+Traceback (most recent call last):
+  File "C:\Users\Admin\Documents\Demo Funded Account Algo\Strategy_Instrument_Optimizer\run_optimizer.py", line 385, in main
+    with OptimizerLock(ROOT/"optimizer_cache"/"running.lock"): run()
+                                                               ~~~^^
+  File "C:\Users\Admin\Documents\Demo Funded Account Algo\Strategy_Instrument_Optimizer\run_optimizer.py", line 271, in run
+    if not sources: raise ValueError('None of the requested instruments could be loaded. Check exact names, fees and MT5 history.')
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: None of the requested instruments could be loaded. Check exact names, fees and MT5 history.
